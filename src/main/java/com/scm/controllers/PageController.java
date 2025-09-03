@@ -15,4 +15,19 @@ public class PageController {
         return "index";
     }
 
+    //About page
+
+    @RequestMapping("/about")
+    public String about(){
+        
+        return "about";
+    }
+
+    //Services page
+     @RequestMapping("/services")
+    public String services(){
+        
+        return "services";
+    }
+
 }
