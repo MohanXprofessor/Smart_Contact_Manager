@@ -11,7 +11,7 @@ public class PageController {
     @RequestMapping("/home")
     public String home(Model model){
         //Sending data to view templates
-        model.addAttribute("title","Smart-Contact-Manager");
+        model.addAttribute("sm","Smart-Contact-Manager");
         return "index";
     }
 
@@ -28,6 +28,19 @@ public class PageController {
     public String services(){
         
         return "services";
+    }
+    //Services page
+     @RequestMapping("/login")
+    public String login(){
+        
+        return "login";
+    }
+
+    //Services page
+     @RequestMapping("/register")
+    public String register(){
+        
+        return "register";
     }
 
 }

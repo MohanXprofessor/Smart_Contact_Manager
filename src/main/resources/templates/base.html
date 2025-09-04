@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html
+  lang="en"
+  class="dark"
+  xmlns:th="http://www.thymeleaf.org"
+  th:fragment="parent(content,title)"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- TailwindCss -->
+    <link data-th-href="@{/css/output.css}" rel="stylesheet" />
+    <!-- Flowbite  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="img/contact.png" type="image/x-icon" />
+
+    <title th:replace="${title}">Home</title>
+  </head>
+  <body>
+    <!-- Common Navbar  -->
+    <div data-th-replace="navbar::navbar"></div>
+    <!-- main content  -->
+    <div th:replace="${content}"></div>
+
+    <!-- common Footer  -->
+    <div data-th-replace="footer::footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+  </body>
+</html>
